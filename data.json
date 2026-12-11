@@ -2,20 +2,24 @@
     "initial_budget": 5000.0,
     "expenses": [
         {
-            "description": "PETROL",
-            "amount": 200.0
-        },
-        {
-            "description": "petrol",
-            "amount": 200.0
-        },
-        {
             "description": "food",
             "amount": 600.0
         },
         {
             "description": "medical",
             "amount": 2000.0
+        },
+        {
+            "description": "movies",
+            "amount": 200.03
+        },
+        {
+            "description": "popcon",
+            "amount": 100.0
+        },
+        {
+            "description": "notebook",
+            "amount": 200.0
         }
     ]
 }

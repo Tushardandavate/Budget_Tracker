@@ -1,0 +1,73 @@
+💰 Budget Management System
+
+A simple command-line-based Budget Management System developed using Python. This application allows users to manage their budget, record daily expenses, calculate total spending, and track their remaining balance.
+
+The application uses JSON file handling to store budget information and expenses permanently, so previously saved data remains available even after restarting the application.
+
+🚀 Features
+
+Set Initial Budget: Enter your starting budget.
+
+Add Expenses: Record expenses with descriptions and amounts.
+
+View Expenses: Display all recorded expenses.
+
+Calculate Total Expenses: Automatically calculate total spending.
+
+Check Remaining Balance: Calculate the remaining budget.
+
+Update Budget: Change your initial budget.
+
+Persistent Data Storage: Automatically save data in a JSON file.
+
+Load Previous Data: Retrieve previously saved budget and expenses.
+
+🛠️ Technologies Used
+
+Python 3
+
+JSON
+
+File Handling
+
+Exception Handling
+
+Functions
+
+Lists and Dictionaries
+
+📂 Project Structure
+
+Budget-Management-System/
+│
+├── main.py
+├── data.json
+└── README.md
+
+The application uses:
+
+json.load() to read existing data.
+
+json.dump() to save updated data.
+
+try-except to handle missing or corrupted JSON files.
+
+🧠 Python Concepts Practiced
+
+This project helped me understand and implement:
+
+Functions and function calling.
+
+Lists and dictionaries.
+
+Loops (for and while).
+
+Conditional statements (if-elif-else).
+
+File handling (open, read and write modes).
+
+JSON serialization and deserialization.
+
+Exception handling.
+
+Data persistence.
