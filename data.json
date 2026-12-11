@@ -1,0 +1,21 @@
+{
+    "initial_budget": 5000.0,
+    "expenses": [
+        {
+            "description": "PETROL",
+            "amount": 200.0
+        },
+        {
+            "description": "petrol",
+            "amount": 200.0
+        },
+        {
+            "description": "food",
+            "amount": 600.0
+        },
+        {
+            "description": "medical",
+            "amount": 2000.0
+        }
+    ]
+}
