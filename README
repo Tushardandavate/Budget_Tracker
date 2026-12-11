@@ -18,6 +18,8 @@ Check Remaining Balance: Calculate the remaining budget.
 
 Update Budget: Change your initial budget.
 
+Delete Expenses:Delete some expenses.
+
 Persistent Data Storage: Automatically save data in a JSON file.
 
 Load Previous Data: Retrieve previously saved budget and expenses.
